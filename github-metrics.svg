@@ -482,7 +482,7 @@
                                 <div class="title">
                                     <span class="prefix">Master</span>
                                     developer
-                                    <span class="gh">ranked 217k out of 265m users</span>
+                                    <span class="gh">ranked 217k out of 266m users</span>
                                 </div>
                                 <div class="text">Published 116 public repositories</div>
                             </div>
@@ -642,7 +642,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Influencer
-                                    <span class="gh">ranked 722k out of 265m users</span>
+                                    <span class="gh">ranked 722k out of 266m users</span>
                                 </div>
                                 <div class="text">Followed by 29 users</div>
                             </div>
@@ -826,7 +826,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 21 Dec 2026, 12:45:41 (timezone Europe/London) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 21 Dec 2026, 21:33:20 (timezone Europe/London) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
