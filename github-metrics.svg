@@ -475,7 +475,7 @@
                                 <div class="title">
                                     <span class="prefix">Master</span>
                                     developer
-                                    <span class="gh">ranked 218k out of 268m users</span>
+                                    <span class="gh">ranked 219k out of 268m users</span>
                                 </div>
                                 <div class="text">Published 116 public repositories</div>
                             </div>
@@ -819,7 +819,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 28 Dec 2026, 18:45:59 (timezone Europe/London) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 29 Dec 2026, 10:41:40 (timezone Europe/London) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
